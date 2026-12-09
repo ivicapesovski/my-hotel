@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Aurelia — Boutique Comfort in the Heart of the City</title>
+  <meta name="description" content="Welcome to Hotel Aurelia. Enjoy comfortable rooms, warm hospitality, and modern amenities for business and leisure stays.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Hotel Aurelia</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#contact" class="nav-cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Boutique Hospitality</p>
+        <h1>A quiet place to unwind, right where you need to be.</h1>
+        <p class="hero-lead">
+          Thoughtfully designed rooms, a fresh morning breakfast, and personal service
+          tailored to make every stay effortless.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Stay</a>
+          <a href="#rooms" class="btn btn-secondary">Explore Rooms</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About Us</p>
+          <h2>Warm hospitality, simple comforts.</h2>
+        </div>
+        <div class="about-text">
+          <p>
+            Hotel Aurelia is an independently run hotel designed for travelers who value
+            calm surroundings, clean design, and genuine care. Whether you are visiting
+            for a weekend getaway or a business trip, our team is here around the clock
+            to ensure a restful stay.
+          </p>
+          <dl class="stats">
+            <div>
+              <dt>Rooms &amp; Suites</dt>
+              <dd>32</dd>
+            </div>
+            <div>
+              <dt>Check-in</dt>
+              <dd>14:00</dd>
+            </div>
+            <div>
+              <dt>Check-out</dt>
+              <dd>11:00</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Accommodations</p>
+          <h2>Rooms &amp; Suites</h2>
+          <p>Every room includes high-speed Wi-Fi, air conditioning, and daily housekeeping.</p>
+        </header>
+
+        <div class="card-grid">
+          <article class="room-card">
+            <div class="room-visual room-standard" aria-hidden="true">
+              <span>Standard</span>
+            </div>
+            <div class="room-body">
+              <div class="room-title-row">
+                <h3>Standard Room</h3>
+                <p class="price">$95 <span>/ night</span></p>
+              </div>
+              <p class="room-desc">
+                Cozy and bright with a queen bed, work desk, and walk-in rain shower.
+              </p>
+              <ul class="room-meta">
+                <li>2 Guests</li>
+                <li>24 m&sup2;</li>
+                <li>City View</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline select-room"
+                data-room="Standard Room"
+              >
+                Select Room
+              </button>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <div class="room-visual room-deluxe" aria-hidden="true">
+              <span>Deluxe</span>
+            </div>
+            <div class="room-body">
+              <div class="room-title-row">
+                <h3>Deluxe Room</h3>
+                <p class="price">$140 <span>/ night</span></p>
+              </div>
+              <p class="room-desc">
+                Spacious king room featuring a private balcony, lounge chair, and espresso machine.
+              </p>
+              <ul class="room-meta">
+                <li>2 Guests</li>
+                <li>34 m&sup2;</li>
+                <li>Balcony</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline select-room"
+                data-room="Deluxe Room"
+              >
+                Select Room
+              </button>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <div class="room-visual room-suite" aria-hidden="true">
+              <span>Suite</span>
+            </div>
+            <div class="room-body">
+              <div class="room-title-row">
+                <h3>Executive Suite</h3>
+                <p class="price">$210 <span>/ night</span></p>
+              </div>
+              <p class="room-desc">
+                Separate living area, king bedroom, soaking tub, and panoramic terrace views.
+              </p>
+              <ul class="room-meta">
+                <li>Up to 4 Guests</li>
+                <li>52 m&sup2;</li>
+                <li>Terrace</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline select-room"
+                data-room="Executive Suite"
+              >
+                Select Room
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="amenities" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">During Your Stay</p>
+          <h2>Hotel Amenities</h2>
+        </header>
+
+        <ul class="amenities-grid">
+          <li class="amenity">
+            <h3>Fresh Breakfast</h3>
+            <p>Complimentary local pastries, seasonal fruit, and freshly brewed coffee served daily.</p>
+          </li>
+          <li class="amenity">
+            <h3>Fast Wi-Fi</h3>
+            <p>Reliable fiber internet throughout all guest rooms, lounge areas, and the garden.</p>
+          </li>
+          <li class="amenity">
+            <h3>24/7 Front Desk</h3>
+            <p>Late arrivals, local recommendations, or luggage storage — always at your service.</p>
+          </li>
+          <li class="amenity">
+            <h3>Private Parking</h3>
+            <p>Complimentary on-site parking for hotel guests with EV charging available.</p>
+          </li>
+          <li class="amenity">
+            <h3>Garden Courtyard</h3>
+            <p>A peaceful outdoor terrace for morning coffee or an evening drink.</p>
+          </li>
+          <li class="amenity">
+            <h3>Airport Transfer</h3>
+            <p>Direct door-to-door shuttle service arranged upon request before arrival.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Reservations &amp; Contact</p>
+          <h2>Plan Your Stay</h2>
+          <p>
+            Send us your preferred dates and room choice. Our reception desk will confirm
+            availability within a few hours.
+          </p>
+          <address class="address-list">
+            <p><strong>Address:</strong> 124 Linden Avenue, Central District</p>
+            <p><strong>Phone:</strong> <a href="tel:+15550192834">+1 (555) 019-2834</a></p>
+            <p><strong>Email:</strong> <a href="mailto:hello@hotelaurelia.example">hello@hotelaurelia.example</a></p>
+          </address>
+        </div>
+
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="checkin">Check-in</label>
+              <input id="checkin" name="checkin" type="date" required>
+            </div>
+            <div class="field">
+              <label for="checkout">Check-out</label>
+              <input id="checkout" name="checkout" type="date" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="room-type">Room Type</label>
+              <select id="room-type" name="roomType" required>
+                <option value="Standard Room">Standard Room ($95/night)</option>
+                <option value="Deluxe Room">Deluxe Room ($140/night)</option>
+                <option value="Executive Suite">Executive Suite ($210/night)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <input id="guests" name="guests" type="number" min="1" max="4" value="2" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Special Requests (optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Early check-in, airport pickup, dietary preferences..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Reservation</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Hotel Aurelia. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
