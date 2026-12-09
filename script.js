@@ -7,6 +7,13 @@ const checkoutInput = document.querySelector("#checkout");
 const statusEl = document.querySelector("#form-status");
 const yearEl = document.querySelector("#year");
 
+// Publishable (anon) key: safe in the browser because RLS only allows INSERT on bookings.
+const SUPABASE_URL = "https://pxykvtnmneilettiiknw.supabase.co";
+const SUPABASE_KEY = "sb_publishable_bujuT2b6t7tKZTUHID1UiA_StRsA_mV";
+const supabaseClient = window.supabase
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY)
+  : null;
+
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
@@ -61,7 +68,7 @@ document.querySelectorAll(".select-room").forEach((button) => {
 
 // Client-side reservation inquiry validation & confirmation
 if (bookingForm && statusEl) {
-  bookingForm.addEventListener("submit", (event) => {
+  bookingForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     statusEl.className = "form-status";
 
@@ -81,6 +88,35 @@ if (bookingForm && statusEl) {
 
     const name = bookingForm.elements.name.value.trim();
     const roomType = bookingForm.elements.roomType.value;
+    const submitBtn = bookingForm.querySelector('button[type="submit"]');
+
+    if (!supabaseClient) {
+      statusEl.textContent = "Booking service is unavailable. Please try again later.";
+      statusEl.classList.add("is-error");
+      return;
+    }
+
+    submitBtn.disabled = true;
+    statusEl.textContent = "Sending your inquiry...";
+
+    const { error } = await supabaseClient.from("bookings").insert({
+      checkin: checkinInput.value,
+      checkout: checkoutInput.value,
+      room_type: roomType,
+      guests: Number(bookingForm.elements.guests.value),
+      name,
+      email: bookingForm.elements.email.value.trim(),
+      notes: bookingForm.elements.notes.value.trim() || null,
+    });
+
+    submitBtn.disabled = false;
+
+    if (error) {
+      console.error(error);
+      statusEl.textContent = "Sorry, we couldn't save your inquiry. Please try again.";
+      statusEl.classList.add("is-error");
+      return;
+    }
 
     statusEl.textContent = `Thank you, ${name}! Your inquiry for the ${roomType} (${checkinInput.value} to ${checkoutInput.value}) has been received.`;
     statusEl.classList.add("is-success");
