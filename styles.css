@@ -1,12 +1,12 @@
 :root {
-  --bg: #fbe8e6;
-  --bg-alt: #f5d6d3;
-  --surface: #fff8f7;
-  --text: #2a1717;
-  --text-muted: #664242;
-  --accent: #a62c2b;
-  --accent-dark: #7f1f1e;
-  --border: #e5b8b4;
+  --bg: #e7f4ec;
+  --bg-alt: #d3eadc;
+  --surface: #f7fcf9;
+  --text: #16261d;
+  --text-muted: #3f5c4b;
+  --accent: #246b45;
+  --accent-dark: #194f32;
+  --border: #b6d8c3;
   --radius: 10px;
   --max-width: 1080px;
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -105,7 +105,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(251, 232, 230, 0.94);
+  background: rgba(231, 244, 236, 0.94);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -197,8 +197,8 @@ a {
 .hero {
   padding: clamp(4.5rem, 10vw, 7.5rem) 0;
   background:
-    linear-gradient(135deg, rgba(72, 16, 18, 0.88), rgba(145, 36, 36, 0.78)),
-    radial-gradient(circle at top right, #d46a6a, #4a1214);
+    linear-gradient(135deg, rgba(16, 48, 30, 0.88), rgba(36, 107, 69, 0.78)),
+    radial-gradient(circle at top right, #6bb88a, #123622);
   color: #fff;
 }
 
@@ -345,15 +345,15 @@ a {
 }
 
 .room-standard {
-  background: linear-gradient(135deg, #9c4a47, #c97a74);
+  background: linear-gradient(135deg, #4b8063, #7cb595);
 }
 
 .room-deluxe {
-  background: linear-gradient(135deg, #7c2d2c, #b3524f);
+  background: linear-gradient(135deg, #2d6647, #559672);
 }
 
 .room-suite {
-  background: linear-gradient(135deg, #52181a, #8f2d2c);
+  background: linear-gradient(135deg, #183d29, #31704d);
 }
 
 .room-body {
